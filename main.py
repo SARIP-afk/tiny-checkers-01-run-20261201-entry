@@ -95,7 +95,7 @@ sp=gm=0
 while 1:
  G=p("/game",{})
  if G["status"]=="done":break
- wt=2**((G["opponent_rating"]-1250)/350)
+ wt=2**((G.get("opponent_rating",1250)-1250)/350)
  while G["status"]=="your_move":
   P=G["position"].split();b=w=k=0
   for i,ch in enumerate(P[0]):
