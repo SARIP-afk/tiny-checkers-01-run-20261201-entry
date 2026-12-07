@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/SARIP-afk/tiny-checkers-01-run-20261201-entry/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/SARIP-afk/tiny-checkers-01-run-20261201-entry/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-A 4 KB Python checkers engine (English draughts): alpha-beta search with a transposition table, killer moves and a history heuristic, iterative deepening on a fixed node budget with a taper that saves the 360-second trial clock, playing the house ladder through the make.fun env.
+A 4 KB Python checkers engine (English draughts), v2: bitboard move generation, PVS alpha-beta search with a packed transposition table and history ordering, capture quiescence, iterative deepening, and a deterministic node pool paced by opponent rating and handicap so the whole 24-game trial stays inside the 360-second clock on a shared CPU. The transposition table is size-capped to stay inside the memory limit.
 
 ## Run it
 
